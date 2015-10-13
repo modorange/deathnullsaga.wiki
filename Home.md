@@ -75,6 +75,9 @@ Stereoopnames met tascam (die een beetje kraakt)
 geluidsoverlast vanwege nieuwe setup, folkmuzikant klopt aan om te klagen
 gevecht met folkband
 
+**Schelvis battle**
+Schellevis vind onze muziek amateuristisch.
+
 Bovenstaand gaan we nooit af krijgen, maar voor het geval dat is dit een goed moment om de gameplay wat meer open te maken. Bijvoorbeeld: bij luistersessie wordt besloten een bandloot account aan te maken. Dit wordt een soort menuoptie naar een scherm waarin je je geld kunt beheren. Geld kun je uitgeven aan voodoo sessies, banduitjes (bands gaan kijken), lessen en gear. Plot gaat verder bij bepaalde banduitjes of wanneer er concerten geboekt kunnen worden (vanaf bepaald aantal exp op bepaalde nrs kun je in pitcher, of p-cafe spelen. briljant ook na aanschaf akoestische instrumenten). Concert geef je door setlist samen te stellen, afhankelijk van de exp in de nrs levert dit meer geld op.
 
 Oh, en laten we de Arum sessies niet vergeten…
